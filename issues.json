@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "issues": [
     {
       "no": 1,
@@ -58,8 +58,14 @@
     {
       "no": 10,
       "date": "2026-11-25",
-      "file": "index.html",
+      "file": "issue-10.html",
       "title": "从5.2万卡集采到平头哥3倍算力"
+    },
+    {
+      "no": 11,
+      "date": "2026-12-02",
+      "file": "index.html",
+      "title": "从股神谢幕到6G时间表"
     }
   ]
 }
